@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "486784804246",
+    "project_id": "mentia-ff0b1",
+    "storage_bucket": "mentia-ff0b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486784804246:android:16cba413229f5b4d37a9b7",
+        "android_client_info": {
+          "package_name": "com.example.primeraapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsxzYyQ9Ld1DXvJQ0FzaPVfP52DxcLwz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486784804246:android:39b40dbd58cb45c937a9b7",
+        "android_client_info": {
+          "package_name": "com.example.primeraapp2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsxzYyQ9Ld1DXvJQ0FzaPVfP52DxcLwz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486784804246:android:c05881cfb9952e2737a9b7",
+        "android_client_info": {
+          "package_name": "com.mentia.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsxzYyQ9Ld1DXvJQ0FzaPVfP52DxcLwz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486784804246-qk1s7gd09nk87ri5veron2itgi68h273.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
