@@ -265,7 +265,7 @@ class _ProblemasComunesScreenState extends State<ProblemasComunesScreen> {
   /// Llama a la API de OpenAI para generar estrategias personalizadas según
   /// el problema y la reflexión del usuario.
   Future<String> _obtenerConsejoIA(String problema, String reflexion) async {
-    const apiKey = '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';
+    const apiKey = 'API-KEY';
     const endpoint = 'https://api.openai.com/v1/chat/completions';
 
     try {
